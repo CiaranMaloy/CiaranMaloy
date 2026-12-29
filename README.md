@@ -8,8 +8,9 @@
 
 <p align="center">
   <a href="https://ciaranmaloy.com">ciaranmaloy.com</a> ·
+  <a href="https://webdesign.ciaranmaloy.com">webdesign.ciaranmaloy.com</a> ·
   <a href="https://www.linkedin.com/in/ciaran-maloy/">LinkedIn</a> ·
-  <a href="mailto:hello@ciaranmaloy.com">hello@ciaranmaloy.com</a>
+  <a href="mailto:hello@ciaranmaloy.com">hello@ciaranmaloy.com</a> .
 </p>
 
 ---
